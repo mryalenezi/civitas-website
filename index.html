@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CIVITAS.KW | Civil &amp; Structural Engineering</title>
+    <meta name="description" content="CIVITAS.KW - Civil &amp; structural engineering knowledge, articles, and reports. Exploring the built world, one concept at a time.">
+    <link rel="stylesheet" href="css/style.css?v=8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <img src="assets/logo.png" alt="CIVITAS.KW Engineering" class="logo-img">
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#articles">Articles</a></li>
+                <li><a href="#reports">Reports</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-badge">EST. 2025</div>
+            <h1 class="hero-title">
+                <span class="hero-title-line">Building</span>
+                <span class="hero-title-line accent">Knowledge,</span>
+                <span class="hero-title-line">One Concept</span>
+                <span class="hero-title-line">at a Time.</span>
+            </h1>
+            <p class="hero-description">
+                A civil &amp; structural engineering platform dedicated to exploring, learning, and sharing the principles that shape the built world.
+            </p>
+            <div class="hero-actions">
+                <a href="#articles" class="btn btn-primary">Explore Articles</a>
+                <a href="#contact" class="btn btn-outline">Get in Touch</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="hero-graphic">
+                <svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" class="hero-svg">
+                    <!-- Abstract structural grid -->
+                    <line x1="50" y1="0" x2="50" y2="500" stroke="var(--accent)" stroke-width="0.5" opacity="0.3"/>
+                    <line x1="150" y1="0" x2="150" y2="500" stroke="var(--accent)" stroke-width="0.5" opacity="0.3"/>
+                    <line x1="250" y1="0" x2="250" y2="500" stroke="var(--accent)" stroke-width="0.5" opacity="0.3"/>
+                    <line x1="350" y1="0" x2="350" y2="500" stroke="var(--accent)" stroke-width="0.5" opacity="0.3"/>
+                    <line x1="0" y1="100" x2="400" y2="100" stroke="var(--accent)" stroke-width="0.5" opacity="0.3"/>
+                    <line x1="0" y1="200" x2="400" y2="200" stroke="var(--accent)" stroke-width="0.5" opacity="0.3"/>
+                    <line x1="0" y1="300" x2="400" y2="300" stroke="var(--accent)" stroke-width="0.5" opacity="0.3"/>
+                    <line x1="0" y1="400" x2="400" y2="400" stroke="var(--accent)" stroke-width="0.5" opacity="0.3"/>
+                    <!-- Building silhouettes -->
+                    <rect x="40" y="180" width="60" height="320" fill="var(--text-primary)" opacity="0.08"/>
+                    <rect x="120" y="100" width="50" height="400" fill="var(--text-primary)" opacity="0.06"/>
+                    <rect x="200" y="60" width="70" height="440" fill="var(--text-primary)" opacity="0.1"/>
+                    <rect x="290" y="140" width="55" height="360" fill="var(--text-primary)" opacity="0.07"/>
+                    <!-- Accent elements -->
+                    <circle cx="200" cy="250" r="80" fill="none" stroke="var(--accent)" stroke-width="1" opacity="0.2"/>
+                    <circle cx="200" cy="250" r="40" fill="none" stroke="var(--accent)" stroke-width="0.5" opacity="0.15"/>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">About</span>
+                <h2 class="section-title">What is Civitas?</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p class="about-lead">
+                        <strong>Civitas</strong>, from Latin, meaning <em>"community"</em> or <em>"citizenry."</em> It represents the idea that engineering is not just about structures, but about the people and communities they serve.
+                    </p>
+                    <p>
+                        Created by <strong>Mr. Yousef Alenezi</strong>, CIVITAS.KW is a platform documenting the journey through civil and structural engineering at university. From soil mechanics to structural analysis, every concept is broken down into clear, visual explanations that make engineering accessible to everyone.
+                    </p>
+                    <p>
+                        Whether you are a fellow engineering student, a professional looking for a refresher, or simply curious about how the built world works, you will find something here for you.
+                    </p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25"/>
+                            </svg>
+                        </div>
+                        <h3>Articles</h3>
+                        <p>In-depth explorations of engineering concepts, from fundamentals to advanced topics.</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z"/>
+                            </svg>
+                        </div>
+                        <h3>Reports</h3>
+                        <p>Detailed technical reports and case studies from coursework and personal research.</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.409a2.25 2.25 0 013.182 0l2.909 2.909M3.75 21h16.5a1.5 1.5 0 001.5-1.5V5.25a1.5 1.5 0 00-1.5-1.5H3.75a1.5 1.5 0 00-1.5 1.5V19.5a1.5 1.5 0 001.5 1.5z"/>
+                            </svg>
+                        </div>
+                        <h3>Visual Learning</h3>
+                        <p>Complex ideas made simple through illustrations, diagrams, and visual breakdowns.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Articles Section -->
+    <section class="section articles" id="articles">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Articles</span>
+                <h2 class="section-title">Latest Articles</h2>
+                <p class="section-subtitle">Deep dives into the principles of civil and structural engineering.</p>
+            </div>
+            <div class="articles-grid">
+                <article class="article-card featured">
+                    <div class="article-image">
+                        <img src="assets/gallery/post%201.jpg" alt="Soil Mechanics" loading="lazy">
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="article-tag">Soil Mechanics</span>
+                            <span class="article-date">Coming Soon</span>
+                        </div>
+                        <h3>Understanding Total Stress, Pore Pressure &amp; Effective Stress</h3>
+                        <p>What really happens when we apply load to soil? A visual breakdown of the relationship between total stress (&sigma;), pore water pressure (u), and effective stress (&sigma;').</p>
+                        <a href="#" class="article-link">Read Article <span>&rarr;</span></a>
+                    </div>
+                </article>
+                <article class="article-card">
+                    <div class="article-image">
+                        <img src="assets/gallery/STRUCTUERS.jpg" alt="Structural Analysis" loading="lazy">
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="article-tag">Structural Analysis</span>
+                            <span class="article-date">Coming Soon</span>
+                        </div>
+                        <h3>Introduction to Structural Load Paths</h3>
+                        <p>How do forces travel through a building? Understanding load paths is fundamental to structural design.</p>
+                        <a href="#" class="article-link">Read Article <span>&rarr;</span></a>
+                    </div>
+                </article>
+                <article class="article-card">
+                    <div class="article-image">
+                        <img src="assets/gallery/POST%201%202.jpg" alt="Materials" loading="lazy">
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="article-tag">Materials</span>
+                            <span class="article-date">Coming Soon</span>
+                        </div>
+                        <h3>Concrete vs Steel: When to Use What</h3>
+                        <p>A practical comparison of the two most essential materials in civil engineering and their ideal applications.</p>
+                        <a href="#" class="article-link">Read Article <span>&rarr;</span></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reports Section -->
+    <section class="section reports" id="reports">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Reports</span>
+                <h2 class="section-title">Technical Reports</h2>
+                <p class="section-subtitle">In-depth reports from coursework, research, and independent study.</p>
+            </div>
+            <div class="reports-list">
+                <a href="assets/reports/steel-concrete-structures.pdf" target="_blank" class="report-item">
+                    <div class="report-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m.75 12l3 3m0 0l3-3m-3 3v-6m-1.5-9H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z"/>
+                        </svg>
+                    </div>
+                    <div class="report-info">
+                        <h3>Steel and Concrete Structures: RC Design</h3>
+                        <p>Executive summary and design of an RC slab supported by a continuous beam with 3 spans, including analysis, detailing, and code compliance.</p>
+                        <span class="report-meta">Structural Design &middot; CE32006 &middot; 52 pages</span>
+                    </div>
+                    <div class="report-arrow">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4.5 12h15m0 0l-6.75-6.75M19.5 12l-6.75 6.75"/>
+                        </svg>
+                    </div>
+                </a>
+                <a href="assets/reports/conceptual-design-portfolio.pdf" target="_blank" class="report-item">
+                    <div class="report-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m.75 12l3 3m0 0l3-3m-3 3v-6m-1.5-9H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z"/>
+                        </svg>
+                    </div>
+                    <div class="report-info">
+                        <h3>Conceptual Design Portfolio and Structural Analysis</h3>
+                        <p>A comprehensive portfolio covering conceptual structural design, load analysis, and engineering decision-making.</p>
+                        <span class="report-meta">Structural Design &middot; CE32005 &middot; 28 pages</span>
+                    </div>
+                    <div class="report-arrow">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4.5 12h15m0 0l-6.75-6.75M19.5 12l-6.75 6.75"/>
+                        </svg>
+                    </div>
+                </a>
+                <a href="assets/reports/hydraulic-design-besos.pdf" target="_blank" class="report-item">
+                    <div class="report-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m.75 12l3 3m0 0l3-3m-3 3v-6m-1.5-9H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z"/>
+                        </svg>
+                    </div>
+                    <div class="report-info">
+                        <h3>Hydraulic Design of the Besos River Compound Channel</h3>
+                        <p>Hydraulic design and analysis of compound channel flow for the Besos River, including Manning's equation and flow distribution.</p>
+                        <span class="report-meta">Fluid Mechanics &middot; CE31003 &middot; 23 pages</span>
+                    </div>
+                    <div class="report-arrow">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4.5 12h15m0 0l-6.75-6.75M19.5 12l-6.75 6.75"/>
+                        </svg>
+                    </div>
+                </a>
+                <a href="assets/reports/open-channel-flow.pdf" target="_blank" class="report-item">
+                    <div class="report-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m.75 12l3 3m0 0l3-3m-3 3v-6m-1.5-9H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z"/>
+                        </svg>
+                    </div>
+                    <div class="report-info">
+                        <h3>Open Channel Flow Laboratory</h3>
+                        <p>Laboratory investigation of open channel flow behaviour, including flow measurement, hydraulic jumps, and energy principles.</p>
+                        <span class="report-meta">Fluid Mechanics &middot; CE31003 &middot; 18 pages</span>
+                    </div>
+                    <div class="report-arrow">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4.5 12h15m0 0l-6.75-6.75M19.5 12l-6.75 6.75"/>
+                        </svg>
+                    </div>
+                </a>
+                <a href="assets/reports/concrete-testing.pdf" target="_blank" class="report-item">
+                    <div class="report-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m.75 12l3 3m0 0l3-3m-3 3v-6m-1.5-9H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z"/>
+                        </svg>
+                    </div>
+                    <div class="report-info">
+                        <h3>Concrete Testing Laboratory</h3>
+                        <p>Laboratory report on concrete mix design, compressive strength testing, and material property analysis.</p>
+                        <span class="report-meta">Materials Engineering &middot; CE31001 &middot; 15 pages</span>
+                    </div>
+                    <div class="report-arrow">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4.5 12h15m0 0l-6.75-6.75M19.5 12l-6.75 6.75"/>
+                        </svg>
+                    </div>
+                </a>
+                <a href="assets/reports/corrosion-report.pdf" target="_blank" class="report-item">
+                    <div class="report-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m.75 12l3 3m0 0l3-3m-3 3v-6m-1.5-9H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z"/>
+                        </svg>
+                    </div>
+                    <div class="report-info">
+                        <h3>Corrosion Laboratory</h3>
+                        <p>Investigation of corrosion mechanisms in civil engineering materials, including electrochemical testing and protective measures.</p>
+                        <span class="report-meta">Materials Engineering &middot; CE31001 &middot; 9 pages</span>
+                    </div>
+                    <div class="report-arrow">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4.5 12h15m0 0l-6.75-6.75M19.5 12l-6.75 6.75"/>
+                        </svg>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Gallery</span>
+                <h2 class="section-title">Visual Library</h2>
+                <p class="section-subtitle">Engineering concepts visualized through diagrams, illustrations, and educational content from our Instagram.</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="assets/gallery/post%201.jpg" alt="Total Stress and Soil Loading" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/gallery/STRUCTUERS.jpg" alt="What Structures Really Carry" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/gallery/DL.jpg" alt="Dead Load" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/gallery/LL.jpg" alt="Live Load" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/gallery/1.jpg" alt="What is a Planted Beam" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/gallery/POST%201%202.jpg" alt="Types of Restraints in Structural Design" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/gallery/post%204.jpg" alt="Terzaghi's Principle" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/gallery/4.jpg" alt="Planted Beam on Site" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/gallery/post%201%203.jpg" alt="Rebar Layout Design" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/gallery/POST%202%202.jpg" alt="Roller Support" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/gallery/brick-model.jpg" alt="3D Brick Model" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/gallery/rebar-sizes.jpg" alt="Rebar Sizes" loading="lazy">
+                </div>
+            </div>
+            <div class="gallery-cta">
+                <div class="instagram-qr">
+                    <img src="assets/qr-code.png" alt="Scan to follow @civitas.kw on Instagram" class="qr-code-img">
+                    <p class="qr-label">Scan to follow</p>
+                </div>
+                <a href="https://www.instagram.com/civitas.kw/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                    <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" style="margin-right: 8px;">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                    </svg>
+                    Follow on Instagram
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Contact</span>
+                <h2 class="section-title">Get in Touch</h2>
+                <p class="section-subtitle">Have a question, suggestion, or want to collaborate? Reach out below.</p>
+            </div>
+            <div class="contact-grid">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="What is this about?" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your Inquiry</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell me more about your inquiry..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                    <div class="form-status" id="formStatus"></div>
+                </form>
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <h3>Connect</h3>
+                        <p>Follow CIVITAS.KW on Instagram for regular engineering content, visual breakdowns, and updates.</p>
+                        <a href="https://www.instagram.com/civitas.kw/" target="_blank" rel="noopener noreferrer" class="contact-social">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                            @civitas.kw
+                        </a>
+                    </div>
+                    <div class="contact-card">
+                        <h3>Location</h3>
+                        <p>KWT - UK</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="nav-logo">
+                        <img src="assets/logo-white.png" alt="CIVITAS.KW Engineering" class="logo-img footer-logo-img">
+                    </div>
+                    <p class="footer-tagline">Building knowledge, one concept at a time.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Navigate</h4>
+                        <a href="#home">Home</a>
+                        <a href="#about">About</a>
+                        <a href="#articles">Articles</a>
+                        <a href="#reports">Reports</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>More</h4>
+                        <a href="#gallery">Gallery</a>
+                        <a href="#contact">Contact</a>
+                        <a href="https://www.instagram.com/civitas.kw/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 CIVITAS.KW. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Coming Soon Toast -->
+    <div class="coming-soon-toast" id="comingSoonToast">
+        <svg class="toast-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 6v6l4 2"/>
+            <circle cx="12" cy="12" r="10"/>
+        </svg>
+        <span>Coming Soon</span>
+    </div>
+
+    <!-- Gallery Lightbox -->
+    <div class="gallery-lightbox" id="galleryLightbox">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 6L6 18M6 6l12 12"/>
+            </svg>
+        </button>
+        <img id="lightboxImg" src="" alt="">
+    </div>
+
+    <script src="js/main.js?v=3"></script>
+</body>
+</html>
